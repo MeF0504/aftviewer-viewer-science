@@ -1,0 +1,21 @@
+[fits]
+version = "1.0.0"
+ext = "fits fit"
+[fits.config]
+
+[healpix]
+version = "1.0.0"
+ext = ""  # extension is same as fits.
+[healpix.config]
+projection = "mollweide"
+map_limit = []
+norm = "None"
+coord = []
+
+[root]
+version = "1.0.0"
+ext = "root"
+[root.config]
+drawer = "matplotlib"
+[root.colors]
+header_color = ["k", 228]
